@@ -1,0 +1,19 @@
+{
+  "name": "Vails Brothers Shrimp, Chicken, & Fish",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to Vails Brothers Shrimp, Chicken, & Fish. We're proud to serve St. Louis.",
+  "services": [],
+  "phone": "",
+  "address": "4420 Manchester Avenue, St. Louis, MO, 63110",
+  "city": "St. Louis",
+  "state": "MO",
+  "zip": "63110",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#82f7f8",
+    "accent": "#d443f1"
+  },
+  "recommended_domain": "vailsbrothersshrimpchickenfish.us",
+  "template": "bold"
+}
